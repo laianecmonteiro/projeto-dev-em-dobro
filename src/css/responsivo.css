@@ -1,0 +1,27 @@
+/* Para usar o responsivo, a gente precisa usar o conceito de media query. A gente informa a partir de que tamanho de largura de tela a gente quer aplicar novos estilos.*/
+
+/* O código abaixo diz que a partir de 768px de largura, o background do header vai ficar vermelho.*/
+/* 768px é um valor comum para definir o ponto de quebra entre telas de desktop e telas de tablet.*/
+
+@media (max-width: 768px) {
+    .header h1 {
+        font-size: 32px;
+
+    }
+
+    .subtitle {
+        font-size: 16px;
+    }
+
+    .card-header {
+        font-size: 16px;
+    }
+
+    .code-grid {
+        flex-direction: column;
+    }
+
+    .code-card {
+        width: 100%;
+    }
+}
